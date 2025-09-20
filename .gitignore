@@ -1,0 +1,17 @@
+data/keystore/
+data/geth/
+data/chaindata/
+# Logs
+*.log
+geth.log
+debug.log
+#Temporary files
+*.tmp
+.DS_Store
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+# Passwords and sensitive config passwords.txt
+.env
