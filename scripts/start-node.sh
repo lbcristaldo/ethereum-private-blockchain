@@ -1,6 +1,6 @@
 #!/bin/bash 
 # Initialize the node 
-
+# still exist?
 echo "Initializing node blockchain"
 ~/go-ethereum/build/bin/geth \
   --datadir ./data \
